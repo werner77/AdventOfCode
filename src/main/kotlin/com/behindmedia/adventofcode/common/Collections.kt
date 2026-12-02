@@ -493,6 +493,14 @@ fun <K, V> defaultMapOf(vararg pairs: Pair<K, V>, defaultValue: () -> V): Defaul
     return DefaultMapWrapper(impl, defaultValue)
 }
 
+fun <T> Iterable<T>.toCountMap(): DefaultMap<T, Int> {
+    val m = defaultMutableMapOf<T, Int> { 0 }
+    for (item in this) {
+        m[item]++
+    }
+    return m
+}
+
 fun <K, V> defaultMutableMapOf(
     putValueImplicitly: Boolean = false,
     defaultValue: () -> V
