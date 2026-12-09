@@ -14,9 +14,6 @@ private fun Iterable<Pair<Long, List<Long>>>.toConnections(): Map<Long, Set<Long
     return result
 }
 
-/**
- * This assumes we start at origin and go only right and down from there
- */
 private fun solve(connections: Map<Long, Collection<Long>>): Map<Coordinate, Long> {
     // 1. a corner has two connections
     // 2. edges have three connections
