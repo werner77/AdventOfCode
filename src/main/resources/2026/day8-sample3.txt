@@ -1,0 +1,3 @@
+Password starting at 60th letter, 8 letters long:
+abcdeacbedccaedebcaecdebcaaccdebcdeaccdebbedeaccdeacbedeaccdceacbedeacc
+                                                           ^^^^^^^^
